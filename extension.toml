@@ -11,8 +11,8 @@ name = "LuaLS"
 languages = ["Lua", "EmmyLuadoc"]
 
 [grammars.lua]
-repository = "https://github.com/tree-sitter-grammars/tree-sitter-lua"
-commit = "10fe0054734eec83049514ea2e718b2a56acd0c9" # v0.5.0
+repository = "https://github.com/notpeter/tree-sitter-lua"
+commit = "aad6b4caf036197d3d7e0579ba029da3beb06b70"
 
 [grammars.emmyluadoc]
 repository = "https://github.com/EmmyLuaLs/tree-sitter-emmyluadoc"
